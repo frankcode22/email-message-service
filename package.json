@@ -1,0 +1,33 @@
+{
+   "name": "message-service",
+   "version": "1.0.0",
+   "description": "Message service with email and SMS support",
+   "main": "server.js",
+   "scripts": {
+      "start": "node server.js",
+      "dev": "nodemon server.js"
+   },
+   "repository": {
+      "type": "git",
+      "url": "git+https://github.com/frankcode22/email-message-service.git"
+   },
+   "keywords": [],
+   "author": "",
+   "license": "ISC",
+   "type": "commonjs",
+   "bugs": {
+      "url": "https://github.com/frankcode22/email-message-service/issues"
+   },
+   "homepage": "https://github.com/frankcode22/email-message-service#readme",
+   "dependencies": {
+      "africastalking": "^0.7.8",
+      "axios": "^1.13.2",
+      "bcrypt": "^6.0.0",
+      "cors": "^2.8.5",
+      "dotenv": "^17.2.3",
+      "express": "^5.2.1",
+      "express-validator": "^7.3.1",
+      "nodemailer": "^7.0.12",
+      "nodemon": "^3.1.11"
+   }
+}
